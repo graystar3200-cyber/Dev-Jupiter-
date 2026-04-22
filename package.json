@@ -1,0 +1,14 @@
+{
+  "name": "dev-jupiter-ban-unban-tools",
+  "version": "2.0.0",
+  "description": "D༙E༙V༙_J༙U༙P༙I༙T༙E༙R༙_B༙A༙N༙_X༙_U༙N༙B༙A༙N༙ T༙O༙O༙L༙S༙ 😈 - Premium Hacking Bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.15.3"
+  },
+  "author": "@jupiter_gray",
+  "license": "MIT"
+}
